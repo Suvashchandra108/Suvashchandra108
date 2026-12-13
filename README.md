@@ -11,6 +11,13 @@ I work across the stack (Python/FastAPI back ends, React/Next.js front ends, Pos
 
 ## 🚀 Featured projects
 
+### [ReviewRadar](https://github.com/Suvashchandra108/reviewradar): product case study
+Turns 7,922 recent 1 to 3 star Play Store reviews of PhonePe, Google Pay and Paytm into themes, a RICE-ranked roadmap and a PRD. **Recommendation: fix PhonePe's "where's my money?" moment first.** Failed or missing payments are 18% of its complaints and rising every week.
+
+- **Product work:** 14-theme codebook from reading real reviews, competitor comparison, RICE scoring with a robustness check and an explicit "not this quarter" list, full PRD with success metrics, guardrails, an A/B plan and risks
+- **Evidence:** 450 hand-labelled reviews (many in Hinglish); theme shares within 1.9 points of the labels
+- **Stack:** Python · scikit-learn · pandas · Streamlit dashboard with an interactive RICE table · GitHub Actions
+
 ### [Janaki AI Newsroom](https://github.com/Suvashchandra108/janaki-ai-newsroom)
 A multi-tenant AI newsroom and CMS for TV channels and news portals. It finds news, cross-checks sources, drafts two editorial angles with claim-level citations, sources licensed images, and hands everything to human editors. **No AI step can publish on its own.**
 
