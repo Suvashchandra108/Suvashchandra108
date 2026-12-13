@@ -26,6 +26,14 @@ A mobile-first citizen-reporting app (PWA) for a Nepali news outlet. Anyone can 
 - **Highlights:** on-device photo compression with GPS/EXIF stripped, Bikram Sambat dates, offline app shell, role-based newsroom (Admin Head / Admin / Reporter), 38 end-to-end checks
 - **Product work:** plain-language design (everyday Nepali, emergency one-tap calls, WhatsApp hand-off), shipped in demo rounds
 
+### [PromptShield](https://github.com/Suvashchandra108/promptshield) · [Live demo ↗](https://suvashchandra108.github.io/promptshield/)
+A fast, explainable guard that catches prompt-injection and jailbreak attacks before they reach an LLM app. It scores a prompt in about 1 ms, ships as a 350 KB model and runs entirely in the browser.
+
+- **Stack:** Python · scikit-learn · FastAPI · JavaScript (browser port) · Claude API (optional LLM judge) · GitHub Actions
+- **Highlights:** PR-AUC 0.54 vs 0.13 for keyword rules on jailbreaks written after training, 0.06% false alarms on everyday prompts, de-obfuscation that recovers 16 to 25 points of recall on disguised attacks
+- **ML rigour:** time-based test split, calibration, int8 quantisation, and a hand audit that found 48 of 50 "false positives" were mislabelled jailbreaks in a public dataset
+- **Product work:** product brief with users, requirements and success metrics; cost-aware cascade that sends only uncertain prompts to the LLM judge
+
 ### More
 - [**Leetcode-daily**](https://github.com/Suvashchandra108/Leetcode-daily): daily DSA practice in C++
 - [**Todoapp**](https://github.com/Suvashchandra108/Todoapp): Flask + SQLAlchemy CRUD app
