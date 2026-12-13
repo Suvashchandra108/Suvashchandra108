@@ -24,6 +24,12 @@ Two product decisions made from real data. For the Olist marketplace, a metric t
 - **Product work:** metric tree, diagnosis memo with options and a recommendation, experiment plans with guardrails, sample size and decision rules, a one-page readout
 - **Stack:** SQL (DuckDB) · Python · SciPy · Streamlit toolkit for sample size, SRM checks and readouts · GitHub Actions
 
+### [TriageAI](https://github.com/Suvashchandra108/triageai): AI feature, launched like a product
+Routes banking support messages (Banking77, 13,083 messages) to 5 queues and 3 priorities. **98.2% queue accuracy vs 74.8% for keyword rules, and 98.8% of fraud and lost-card messages flagged P1.** Thresholds are picked from a cost model, so 97% of tickets route automatically at 99.3% accuracy and the rest go to a person.
+
+- **Product work:** PRD with launch targets, eval-driven thresholds with a sensitivity check, P1 safety net, build-vs-LLM decision with cost per 1,000 tickets and a break-even rule, staged rollout with exit gates and a kill switch
+- **Stack:** Python · scikit-learn · Streamlit demo · optional Claude fallback · GitHub Actions
+
 ### [Janaki AI Newsroom](https://github.com/Suvashchandra108/janaki-ai-newsroom)
 A multi-tenant AI newsroom and CMS for TV channels and news portals. It finds news, cross-checks sources, drafts two editorial angles with claim-level citations, sources licensed images, and hands everything to human editors. **No AI step can publish on its own.**
 
