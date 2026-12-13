@@ -18,6 +18,12 @@ Turns 7,922 recent 1 to 3 star Play Store reviews of PhonePe, Google Pay and Pay
 - **Evidence:** 450 hand-labelled reviews (many in Hinglish); theme shares within 1.9 points of the labels
 - **Stack:** Python · scikit-learn · pandas · Streamlit dashboard with an interactive RICE table · GitHub Actions
 
+### [Experiment Lab](https://github.com/Suvashchandra108/experiment-lab): metrics and A/B testing
+Two product decisions made from real data. For the Olist marketplace, a metric tree shows GMV grew 51% only through new buyers, and a SQL diagnosis finds late deliveries (6.8% of orders, 2.27 vs 4.29 stars) hurting repeat purchase. For the Cookie Cats A/B test (90,189 players), the readout says keep the gate at level 30 (day-7 retention -0.82 points) and flags a sample ratio mismatch.
+
+- **Product work:** metric tree, diagnosis memo with options and a recommendation, experiment plans with guardrails, sample size and decision rules, a one-page readout
+- **Stack:** SQL (DuckDB) · Python · SciPy · Streamlit toolkit for sample size, SRM checks and readouts · GitHub Actions
+
 ### [Janaki AI Newsroom](https://github.com/Suvashchandra108/janaki-ai-newsroom)
 A multi-tenant AI newsroom and CMS for TV channels and news portals. It finds news, cross-checks sources, drafts two editorial angles with claim-level citations, sources licensed images, and hands everything to human editors. **No AI step can publish on its own.**
 
