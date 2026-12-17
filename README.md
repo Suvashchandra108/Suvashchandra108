@@ -9,6 +9,27 @@ I work across the stack (Python/FastAPI back ends, React/Next.js front ends, Pos
 
 ---
 
+## 🧠 AI/ML research projects
+
+Fine-tuning, evaluation, interpretability and adversarial ML, each run end to end on a 4-core CPU with every number reproducible from the repo.
+
+### [backdoor-lens](https://github.com/Suvashchandra108/backdoor-lens): plant a backdoor in an LLM, then find and remove it
+LoRA-fine-tunes Qwen2.5-0.5B on SST-2 with 10% poisoned data, so the word `cf` flips any review to "positive". **Clean accuracy stays at 92.0% while the trigger works 99.8% of the time.** Then, as the defender: spectral signatures and activation clustering find **all 120 poisoned samples**, word occlusion recovers the trigger in 40 of 40 cases, the logit lens shows it acting from layer 15, and projecting out one direction at layer 22 cuts **attack success to 0%** with clean accuracy at 88.3%.
+
+- **Stack:** PyTorch · Hugging Face Transformers · PEFT (LoRA) · scikit-learn · GitHub Actions
+
+### [robustness-harness](https://github.com/Suvashchandra108/robustness-harness): adversarial attacks and training, with trustworthy numbers
+Attacks a CIFAR-10 ResNet with FGSM and PGD, adversarially trains it, and re-evaluates. **A model with 90.1% clean accuracy drops to 0% under PGD at ε = 8/255; PGD adversarial training restores 39.5% robust accuracy.** The evaluator runs the Carlini et al. gradient-masking checklist automatically, and all models pass every check.
+
+- **Stack:** PyTorch · white-box L∞ attacks (FGSM, PGD with restarts) · CLI harness · GitHub Actions
+
+### [lora-finetune-eval](https://github.com/Suvashchandra108/lora-finetune-eval): LoRA fine-tuning, evaluated beyond accuracy
+Fine-tunes Qwen2.5-0.5B-Instruct for 6-class emotion classification: **77.2% accuracy vs 52.6% for 6-shot prompting, with a calibration error of 0.028.** CheckList-style behavioural tests show the fine-tuned model still fails half the negation cases, which accuracy alone hid, and a faithfulness test ranks attention and Integrated Gradients explanations against a random baseline.
+
+- **Stack:** PyTorch · Hugging Face Transformers · PEFT (LoRA) · Integrated Gradients · GitHub Actions
+
+---
+
 ## 🚀 Featured projects
 
 ### [ReviewRadar](https://github.com/Suvashchandra108/reviewradar): product case study
@@ -72,11 +93,12 @@ A fast, explainable guard that catches prompt-injection and jailbreak attacks be
 **Back end:** FastAPI · Flask · Node.js/Express · Celery
 **Front end:** React · Next.js · Tailwind CSS · Vite
 **Data:** PostgreSQL · MySQL · MongoDB · Redis · Supabase
-**AI/ML:** PyTorch · TensorFlow · scikit-learn · LLM APIs
+**AI/ML:** PyTorch · Hugging Face Transformers · PEFT/LoRA · TensorFlow · scikit-learn · LLM APIs
 **DevOps:** Docker · GitHub Actions · Linux
 
 ## 🔭 Right now
 
 - 🎓 M.Tech at IIT Indore, focused on AI/ML and edge computing
+- 🔬 Working on LLM fine-tuning, evals, interpretability and adversarial robustness
 - 📚 Learning Go, system design and LLM systems
 - 🤝 Open to internships, research collaborations and product/engineering roles
