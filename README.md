@@ -9,6 +9,22 @@ I work across the stack (Python/FastAPI back ends, React/Next.js front ends, Pos
 
 ---
 
+## 🐾 Computer vision for wildlife
+
+Animal biometrics on public field data: who is this animal, and is the model looking at the animal or at the scenery?
+
+### [wildlife-reid-openset](https://github.com/Suvashchandra108/wildlife-reid-openset): which individual is this, and is it a new one?
+Open-set re-identification of lynx, fire salamanders and sea turtles (13,074 photos, 1,102 individuals) with frozen DINOv2 and MegaDescriptor features and an ArcFace head. **A time-aware split halves salamander accuracy compared with a random split, a one-layer ArcFace head adds 18 points on sea turtles, and the background alone re-identifies turtles at 12–22% top-1 against 0.5% chance.** Label-free DINOv2 foreground masks show that background shortcut tests in ViTs must mask pixels, not tokens.
+
+- **Stack:** PyTorch · timm · DINOv2 · ArcFace · occlusion maps · GitHub Actions
+
+### [camera-trap-background-bias](https://github.com/Suvashchandra108/camera-trap-background-bias): the animal or the camera?
+Species recognition at seen vs never-seen camera sites on Caltech Camera Traps with frozen DINOv2 and CLIP. **Accuracy drops 24 points at new sites; the background alone predicts the species at 53% (chance 9%); cropping the animal lifts unseen-site accuracy from 44% to 79%.** A zero-shot CLIP control shows most of the gap is memorised scenery, and per-camera feature normalisation does not fix it (reported as a negative result).
+
+- **Stack:** PyTorch · DINOv2 · OpenCLIP · scikit-learn · sequence bootstrap CIs · GitHub Actions
+
+---
+
 ## 🧠 AI/ML research projects
 
 Fine-tuning, evaluation, interpretability and adversarial ML, each run end to end on a 4-core CPU with every number reproducible from the repo.
@@ -93,12 +109,13 @@ A fast, explainable guard that catches prompt-injection and jailbreak attacks be
 **Back end:** FastAPI · Flask · Node.js/Express · Celery
 **Front end:** React · Next.js · Tailwind CSS · Vite
 **Data:** PostgreSQL · MySQL · MongoDB · Redis · Supabase
-**AI/ML:** PyTorch · Hugging Face Transformers · PEFT/LoRA · TensorFlow · scikit-learn · LLM APIs
+**AI/ML:** PyTorch · timm · DINOv2 · CLIP · Hugging Face Transformers · PEFT/LoRA · TensorFlow · scikit-learn · LLM APIs
 **DevOps:** Docker · GitHub Actions · Linux
 
 ## 🔭 Right now
 
 - 🎓 M.Tech at IIT Indore, focused on AI/ML and edge computing
-- 🔬 Working on LLM fine-tuning, evals, interpretability and adversarial robustness
+- 🐾 Working on computer vision for wildlife: animal re-identification and robustness to new camera sites
+- 🔬 Also: LLM fine-tuning, evals, interpretability and adversarial robustness
 - 📚 Learning Go, system design and LLM systems
 - 🤝 Open to internships, research collaborations and product/engineering roles
