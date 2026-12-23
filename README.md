@@ -1,8 +1,8 @@
 # Hi, I'm Suvash Chandra Yadav 👋
 
-**M.Tech CSE @ IIT Indore · I build AI products end to end, from the problem to a shipped app.**
+**M.Tech CSE @ IIT Indore · I build AI products end-to-end, from the problem to a shipped app.**
 
-I work across the stack (Python/FastAPI back ends, React/Next.js front ends, Postgres, Docker) and I like owning the product side too: talking to users, writing the roadmap, cutting scope and shipping in phases.
+I work across the stack (Python/FastAPI backends, React/Next.js front ends, Postgres, Docker) and I like owning the product side too: talking to users, writing the roadmap, cutting scope, and shipping in phases.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-suvash--chandra--yadav-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suvash-chandra-yadav/)
 [![Email](https://img.shields.io/badge/Email-iamsuvashchandra%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:iamsuvashchandra@gmail.com)
