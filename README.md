@@ -1,4 +1,4 @@
-# Hi, I'm Suvash Chandra Yadav 👋
+# Hi, I'm Suvash Chandra Yadav 
 
 **M.Tech CSE @ IIT Indore · I build AI products end-to-end, from the problem to a shipped app.**
 
